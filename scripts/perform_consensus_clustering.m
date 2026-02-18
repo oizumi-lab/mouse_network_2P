@@ -35,7 +35,7 @@ end
 tau = 0; reps = 1;
 total_time = 0;
 for s_i = 1:2
-  for j = 1:fr_size(s_i, mouse_num)
+  for j = 1:fr_size(s_i)
     if weighted == 0 && calc_all_density == 1
       loaded_file_name = ['../mouse_data/modularity_res/', coarse_str, 'sp_res_', sleep_or_ane, '_density_all_', num2str(each_nTrials), roi_ac_str, '_', num2str(mouse_num), '_', num2str(s_i), '_', num2str(j), '.mat'];
       load(loaded_file_name, 'Ci_each');
